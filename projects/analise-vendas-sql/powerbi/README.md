@@ -10,3 +10,5 @@ Direção única das dimensões/pedidos para itens. Crie as medidas de [measures
 Compare os números de [relatórios CSV](../reports/) com os cartões: R$ 4.948,00; 10 concluídos; 2 cancelados; 16,67%; R$ 494,80. Validação independente em SQLite, não no Power BI Desktop.
 
 **Limite:** scripts M e DAX preparados, porém não executados no motor Power BI; não é um PBIX/PBIP e não há publicação no serviço.
+
+[Casos de aceitação com resultados de referência](VALIDATION.md).

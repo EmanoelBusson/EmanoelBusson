@@ -8,6 +8,7 @@ permissions:
 jobs:
   checks:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,3 +29,25 @@ jobs:
       - name: Logistics dashboard checks
         working-directory: projects/analise-logistica
         run: node tests/test_dashboard.mjs
+      - name: Install Chromium for real-browser validation
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Validate dashboards in Chromium desktop and mobile
+        run: node tests/browser.mjs
+      - name: Assemble offline portfolio demo
+        run: |
+          mkdir -p demo-package/demo demo-package/projects/{analise-vendas-sql,analise-logistica,analise-comercial-excel}
+          cp demo/index.html demo-package/demo/
+          cp projects/analise-vendas-sql/dashboard.html demo-package/projects/analise-vendas-sql/
+          cp projects/analise-logistica/dashboard.html demo-package/projects/analise-logistica/
+          cp projects/analise-comercial-excel/{Analise_Comercial_Excel.xlsx,Painel.png} demo-package/projects/analise-comercial-excel/
+      - name: Upload demo and browser evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-demo-and-browser-evidence
+          path: |
+            demo-package/
+            browser-evidence/
+          if-no-files-found: error
+          retention-days: 30
