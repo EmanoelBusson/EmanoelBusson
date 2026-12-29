@@ -10,8 +10,10 @@ Auditoria em 29/12/2026.
 - [x] Reposicionar o README do perfil para vagas de dados e BI.
 - [x] Dar prioridade a projetos de dados e manter projetos de programação como complementares.
 - [x] Preservar repositórios e visibilidades, sem exclusões.
-- [ ] Revisar bio pública e inserir: Analista de Dados Júnior | Python • SQL • Excel • Power BI.
-- [ ] Fixar o dashboard COVID-19 e, quando for um repositório próprio, o estudo de vendas.
+- [x] Verificar visualmente a publicação do README no perfil público.
+- [x] Conferir os projetos fixados: o dashboard COVID-19 já está fixado.
+- [ ] Atualizar bio pública (ainda orientada a desenvolvimento Java/Spring) para: Analista de Dados Júnior | Python • SQL • Excel • Power BI.
+- [ ] Colocar o dashboard COVID-19 em primeiro lugar nos projetos fixados e, quando for um repositório próprio, fixar o estudo de vendas.
 - [ ] Revisar projetos de exercícios vazios para eventual arquivamento após decisão do proprietário.
 - [ ] Completar README de repositórios públicos que mereçam continuar em destaque.
 - [ ] Verificar os links de demonstração, versões antigas do portfólio e eventuais segredos/dados pessoais antes de publicar qualquer repositório privado.
