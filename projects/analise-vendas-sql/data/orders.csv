@@ -1,0 +1,13 @@
+order_id,order_date,region,channel,status
+1,2026-01-05,Sudeste,Online,Concluido
+2,2026-01-12,Sul,Loja,Concluido
+3,2026-01-19,Nordeste,Online,Cancelado
+4,2026-01-25,Sudeste,Loja,Concluido
+5,2026-02-02,Nordeste,Online,Concluido
+6,2026-02-08,Sul,Online,Concluido
+7,2026-02-14,Sudeste,Loja,Concluido
+8,2026-02-22,Sudeste,Online,Cancelado
+9,2026-03-03,Nordeste,Loja,Concluido
+10,2026-03-11,Sul,Online,Concluido
+11,2026-03-20,Sudeste,Online,Concluido
+12,2026-03-28,Nordeste,Loja,Concluido

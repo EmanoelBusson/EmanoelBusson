@@ -1,39 +1,34 @@
-# Olá! Eu sou Emanoel Busson 👋
+# Emanoel Busson
 
-**Bacharel em Ciência da Computação | MBA em Tecnologia para Negócios: AI, Data Science e Big Data (PUCRS)**
+**Ciência da Computação | MBA em Tecnologia para Negócios: AI, Data Science e Big Data (PUCRS)**
 
-🎯 **Objetivo profissional:** Analista de Dados Júnior, Assistente de Dados ou áreas relacionadas a indicadores, relatórios e inteligência de negócios.
+Busco oportunidades como **Analista de Dados Júnior**, Assistente de Dados ou Analista de BI Júnior. Meu objetivo é aplicar conhecimentos de tecnologia à organização, exploração e comunicação de dados, apoiando a tomada de decisão.
 
-Tenho formação em tecnologia e desenvolvo projetos práticos envolvendo programação, organização, exploração e visualização de dados. Busco aplicar raciocínio analítico e conhecimentos técnicos para transformar informações em análises úteis à tomada de decisão.
+## Projetos de dados
 
-## 📊 Projetos de dados em destaque
+| Projeto | Tecnologias | O que demonstra |
+|---|---|---|
+| [COVID-19 no Brasil](https://github.com/EmanoelBusson/analise-dados-covid19) | Python, pandas, Plotly, Streamlit | Limpeza e validação de dados, filtros, séries temporais, resumo por UF e exportação CSV |
+| [Análise comercial com SQL](projects/analise-vendas-sql/) | SQLite, SQL, Python | Modelo relacional, consultas, indicadores, análise de receita e relatórios CSV com base fictícia |
 
-### [Análise de Dados COVID-19 no Brasil](https://github.com/EmanoelBusson/analise-dados-covid19)
-Aplicação em **Python, pandas, Plotly e Streamlit** que consulta uma base pública de casos e óbitos e permite explorar séries temporais e indicadores por unidade federativa. O repositório documenta a origem dos dados, os filtros e as limitações da análise.
+Projetos de estudo e portfólio, incluindo melhorias guiadas com assistência de IA, voltadas à consolidação prática de competências em dados.
 
-## 🛠️ Competências
+## Competências
 
-- **Análise de dados:** Python, pandas, organização de bases, gráficos e exploração de indicadores.
-- **Visualização:** Plotly e Streamlit; conhecimentos de Power BI.
-- **Consultas e produtividade:** conhecimentos de SQL e Excel.
-- **Tecnologia:** Git, GitHub, JavaScript e fundamentos de desenvolvimento web.
+- **Dados:** Python, pandas, SQL, manipulação de CSV e análise exploratória.
+- **Visualização:** Plotly e Streamlit; conhecimentos de Power BI e Excel.
+- **Ferramentas:** Git, GitHub, SQLite e fundamentos de desenvolvimento de software.
 
-> Este perfil apresenta projetos e conhecimentos técnicos; não substitui comprovação de experiência profissional.
+## Formação
 
-## 💻 Outros projetos de programação
-
-- [Sistema de Restaurantes em Python](https://github.com/EmanoelBusson/SistemaDeRestaurantePython) — programação orientada a objetos e cálculo de médias de avaliações.
-- [RestauranteFaculdade](https://github.com/EmanoelBusson/RestauranteFaculdade) — projeto acadêmico de desenvolvimento de site para restaurante.
-- [Avengers — Interface Interativa](https://github.com/EmanoelBusson/project-avgdoomsday) — interface com busca, filtros e interação em JavaScript.
-
-## 🎓 Formação
-
-- **Bacharelado em Ciência da Computação** — Anhanguera.
 - **MBA em Tecnologia para Negócios: AI, Data Science e Big Data** — PUCRS.
+- **Bacharelado em Ciência da Computação** — Anhanguera.
 
-## 📫 Contato
+## Outros projetos
 
-- [LinkedIn](https://www.linkedin.com/in/emanoel-busson-6196b1238/)
-- [E-mail](mailto:emanoelbusson17@gmail.com)
+- [Sistema de Restaurantes em Python](https://github.com/EmanoelBusson/SistemaDeRestaurantePython) — fundamentos de programação orientada a objetos e cálculo de médias de avaliações.
+- [RestauranteFaculdade](https://github.com/EmanoelBusson/RestauranteFaculdade) — projeto de desenvolvimento web.
 
-📍 São Paulo, SP | Aberto a oportunidades de entrada na área de Dados.
+## Contato
+
+São Paulo, SP · [LinkedIn](https://www.linkedin.com/in/emanoel-busson-6196b1238/) · [E-mail](mailto:emanoelbusson17@gmail.com)
