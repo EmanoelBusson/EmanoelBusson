@@ -1,0 +1,62 @@
+name: Portfolio Pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'demo/**'
+      - 'projects/**'
+      - 'scripts/build_pages.py'
+      - 'tests/pages.mjs'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Publish on GitHub Pages (requires Pages configured for Actions)
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build whitelisted site and COVID snapshot
+        run: python scripts/build_pages.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Verify site navigation and COVID filters
+        run: node tests/pages.mjs
+      - name: Upload verified site as downloadable artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-pages-site
+          path: pages-site/
+      - name: Upload Pages artifact
+        if: github.event_name == 'workflow_dispatch' && inputs.deploy
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: pages-site
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
