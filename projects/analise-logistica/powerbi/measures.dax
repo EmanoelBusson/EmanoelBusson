@@ -1,0 +1,22 @@
+// Crie uma medida de cada vez, com a tabela Shipments.
+Pedidos = COUNTROWS(Shipments)
+
+Entregues = CALCULATE([Pedidos], KEEPFILTERS(Shipments[status] = "Entregue"))
+
+Pendentes = CALCULATE([Pedidos], KEEPFILTERS(Shipments[status] = "Pendente"))
+
+Cancelados = CALCULATE([Pedidos], KEEPFILTERS(Shipments[status] = "Cancelado"))
+
+No Prazo = COUNTROWS(FILTER(Shipments, Shipments[status] = "Entregue" && Shipments[delivered_date] <= Shipments[promised_date]))
+
+Atrasos = [Entregues] - [No Prazo]
+
+Completos no Prazo = COUNTROWS(FILTER(Shipments, Shipments[status] = "Entregue" && Shipments[delivered_date] <= Shipments[promised_date] && Shipments[delivered_qty] = Shipments[ordered_qty]))
+
+OTD = DIVIDE([No Prazo], [Entregues])
+
+OTIF = DIVIDE([Completos no Prazo], [Entregues])
+
+Frete BRL = DIVIDE(SUM(Shipments[freight_cents]), 100)
+
+Frete Médio = DIVIDE([Frete BRL], [Entregues])

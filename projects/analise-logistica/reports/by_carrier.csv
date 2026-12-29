@@ -1,0 +1,4 @@
+carrier,orders,delivered,pending,canceled,on_time,late,otif_count,freight_cents,otd_pct,otif_pct,avg_freight
+Transportadora A,48,36,9,3,25,11,22,252267,69.44,61.11,70.07
+Transportadora B,47,44,2,1,26,18,22,307444,59.09,50.0,69.87
+Transportadora C,55,48,6,1,30,18,26,323835,62.5,54.17,67.47

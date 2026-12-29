@@ -1,0 +1,9 @@
+Receita BRL = CALCULATE(DIVIDE(SUMX(Items, Items[quantity] * Items[unit_price_cents]), 100), KEEPFILTERS(Orders[status] = "Concluido"))
+
+Pedidos Concluidos = CALCULATE(COUNTROWS(Orders), KEEPFILTERS(Orders[status] = "Concluido"))
+
+Pedidos Cancelados = CALCULATE(COUNTROWS(Orders), KEEPFILTERS(Orders[status] = "Cancelado"))
+
+Taxa Cancelamento = DIVIDE([Pedidos Cancelados], COUNTROWS(Orders))
+
+Ticket Medio = DIVIDE([Receita BRL], [Pedidos Concluidos])

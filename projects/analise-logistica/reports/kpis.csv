@@ -1,0 +1,2 @@
+orders,delivered,pending,canceled,on_time,late,otif_count,freight_cents,otd_pct,otif_pct,avg_freight
+150,128,17,5,81,47,70,883546,63.28,54.69,69.03

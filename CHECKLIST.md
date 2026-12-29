@@ -1,6 +1,6 @@
 # Checklist de portfólio — Analista de Dados Júnior
 
-Auditoria em 29/12/2026.
+Auditoria e implementação em 29/12/2026.
 
 ## Diagnóstico e organização
 
@@ -10,10 +10,8 @@ Auditoria em 29/12/2026.
 - [x] Reposicionar o README do perfil para vagas de dados e BI.
 - [x] Dar prioridade a projetos de dados e manter projetos de programação como complementares.
 - [x] Preservar repositórios e visibilidades, sem exclusões.
-- [x] Verificar visualmente a publicação do README no perfil público.
-- [x] Conferir os projetos fixados: o dashboard COVID-19 já está fixado.
-- [ ] Atualizar bio pública (ainda orientada a desenvolvimento Java/Spring) para: Analista de Dados Júnior | Python • SQL • Excel • Power BI.
-- [ ] Colocar o dashboard COVID-19 em primeiro lugar nos projetos fixados e, quando for um repositório próprio, fixar o estudo de vendas.
+- [ ] Revisar bio pública e inserir: Analista de Dados Júnior | Python • SQL • Excel • Power BI.
+- [ ] Fixar COVID-19, repositório de perfil e, quando tiverem repositórios próprios, os estudos de vendas/logística (requer conta autenticada).
 - [ ] Revisar projetos de exercícios vazios para eventual arquivamento após decisão do proprietário.
 - [ ] Completar README de repositórios públicos que mereçam continuar em destaque.
 - [ ] Verificar os links de demonstração, versões antigas do portfólio e eventuais segredos/dados pessoais antes de publicar qualquer repositório privado.
@@ -38,16 +36,22 @@ Auditoria em 29/12/2026.
 - [ ] Criar repositório próprio para o estudo, se desejado, e fixá-lo no perfil.
 
 ### Excel e BI
-- [ ] Construir painel de vendas no Power BI a partir da base do projeto SQL.
-- [ ] Documentar modelo, relacionamentos e medidas (DAX somente após implementação).
-- [ ] Construir workbook Excel com tabelas dinâmicas e indicadores.
-- [ ] Incluir capturas e arquivos .pbix/.xlsx sem informação privada.
+- [x] Publicar workbook Excel comercial com quatro abas, fórmulas e gráficos nativos.
+- [x] Validar KPIs, recálculo, reconciliação, estrutura e formatação do XLSX.
+- [x] Incluir captura renderizada do painel Excel.
+- [x] Preparar scripts M, medidas DAX, temas e instruções de montagem para vendas e logística.
+- [ ] Executar M/DAX no Power BI Desktop e validar visualmente; salvar arquivo PBIX.
+- [ ] Praticar tabelas dinâmicas nativas e expansão de intervalos do Excel.
 
-### Terceiro estudo de caso
-- [ ] Selecionar base pública de logística, operações ou atendimento.
-- [ ] Definir pergunta de negócio, tratamento, métricas, conclusões e limitações.
-- [ ] Documentar fonte/licença e instruções reproduzíveis.
-- [ ] Consolidar Python, SQL e visualização em um fluxo de dados.
+### Logística — OTD e OTIF
+- [x] Construir base sintética reproduzível com 150 pedidos e dicionário.
+- [x] Definir KPIs de prazo, completude, status e frete; documentar limitações.
+- [x] Implementar Python, SQLite e quatro relatórios CSV.
+- [x] Executar seis testes Python e reconciliar resultados SQL.
+- [x] Implementar painel HTML com filtros, validar lógica JavaScript (DOM simulado).
+- [x] Validar quatro dimensões do painel comercial HTML contra relatórios SQL (DOM simulado).
+- [ ] Revisar layout dos painéis HTML em navegador real (Chromium local indisponível).
+- [ ] Próximo projeto: usar uma base pública com licença identificada.
 
 ## Para entrevistas
 

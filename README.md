@@ -9,7 +9,10 @@ Busco oportunidades como **Analista de Dados Júnior**, Assistente de Dados ou A
 | Projeto | Tecnologias | O que demonstra |
 |---|---|---|
 | [COVID-19 no Brasil](https://github.com/EmanoelBusson/analise-dados-covid19) | Python, pandas, Plotly, Streamlit | Limpeza e validação de dados, filtros, séries temporais, resumo por UF e exportação CSV |
-| [Análise comercial com SQL](https://github.com/EmanoelBusson/EmanoelBusson/tree/main/projects/analise-vendas-sql) | SQLite, SQL, Python | Modelo relacional, consultas, indicadores, análise de receita e relatórios CSV com base fictícia |
+| [Análise comercial com SQL](projects/analise-vendas-sql/) | SQLite, SQL, Python | Modelo relacional, consultas, indicadores, análise de receita e relatórios CSV com base fictícia |
+| [Painel comercial em Excel](projects/analise-comercial-excel/) | Excel, fórmulas, gráficos | Workbook com quatro abas, indicadores e reconciliação com SQL |
+| [Análise logística — OTD e OTIF](projects/analise-logistica/) | Python, SQLite, JavaScript, CSV | 150 pedidos simulados, indicadores e painel com filtros |
+| [Power BI — materiais de montagem](projects/analise-logistica/powerbi/) | Power Query M, DAX | Scripts e roteiro de validação; execução no Desktop pendente |
 
 Projetos de estudo e portfólio, incluindo melhorias guiadas com assistência de IA, voltadas à consolidação prática de competências em dados.
 

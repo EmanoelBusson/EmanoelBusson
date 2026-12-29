@@ -55,6 +55,12 @@ python -m unittest discover -s tests -v
 
 Os cinco relatórios em [reports/](reports/) estão versionados como exemplo e são regenerados pelo comando acima. Podem ser importados em Excel ou Power BI. O arquivo `analysis.sql` contém as consultas, e `schema.sql`, o modelo relacional.
 
+## Evidências adicionais
+
+- [Dashboard HTML](dashboard.html): baixe e abra no navegador; mudança da dimensão selecionada. `node test_dashboard.mjs` valida as quatro dimensões contra os CSVs em DOM simulado.
+- [Workbook Excel](../analise-comercial-excel/): quatro abas, fórmulas e gráficos, KPIs reconciliados com SQL.
+- [Power BI](powerbi/): consultas M, medidas DAX e tema preparados; validação no Desktop pendente.
+
 ## Próximo passo de aprendizado
 
 - [ ] Recriar as consultas sem assistência e explicar a granularidade do ticket médio.
