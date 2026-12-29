@@ -18,6 +18,7 @@ Projetos de estudo e portfólio, incluindo melhorias guiadas com assistência de
 
 ## Demonstrações e qualidade
 
+- **[Portfólio online — painéis interativos e workbook Excel](https://emanoelbusson.github.io/EmanoelBusson/)** — demonstrações comercial, logística e COVID-19 publicadas pelo GitHub Pages.
 - [Painéis e workbook — instruções para abrir](https://github.com/EmanoelBusson/EmanoelBusson/tree/main/demo).
 - [Testes automatizados e evidências — GitHub Actions](https://github.com/EmanoelBusson/EmanoelBusson/actions/workflows/data-quality.yml).
 - [Power BI comercial](https://github.com/EmanoelBusson/EmanoelBusson/tree/main/projects/analise-vendas-sql/powerbi) e [logística](https://github.com/EmanoelBusson/EmanoelBusson/tree/main/projects/analise-logistica/powerbi): consultas M, DAX, tema e casos de aceitação para montagem no Desktop.
