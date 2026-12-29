@@ -1,36 +1,39 @@
-# Olá, eu sou Emanoel Busson 👋
+# Olá! Eu sou Emanoel Busson 👋
 
-Sou bacharel em Ciência da Computação, com MBA pela PUCRS, e busco oportunidades como Desenvolvedor Júnior.
+**Bacharel em Ciência da Computação | MBA em Tecnologia para Negócios: AI, Data Science e Big Data (PUCRS)**
 
-Meu foco é desenvolvimento de software com Java, Spring Boot e JavaScript. Neste perfil, compartilho projetos e minha evolução na construção de aplicações web.
+🎯 **Objetivo profissional:** Analista de Dados Júnior, Assistente de Dados ou áreas relacionadas a indicadores, relatórios e inteligência de negócios.
 
-## 💻 Tecnologias
+Tenho formação em tecnologia e desenvolvo projetos práticos envolvendo programação, organização, exploração e visualização de dados. Busco aplicar raciocínio analítico e conhecimentos técnicos para transformar informações em análises úteis à tomada de decisão.
 
-- **Backend:** Java 21, Spring Boot, Spring Data JPA e APIs REST
-- **Frontend:** HTML5, CSS3 e JavaScript
-- **Python e dados:** Python, pandas, Streamlit e Plotly
-- **Ferramentas:** Git, GitHub, Maven e Docker
+## 📊 Projetos de dados em destaque
 
-## 🚀 Projetos em destaque
+### [Análise de Dados COVID-19 no Brasil](https://github.com/EmanoelBusson/analise-dados-covid19)
+Aplicação em **Python, pandas, Plotly e Streamlit** que consulta uma base pública de casos e óbitos e permite explorar séries temporais e indicadores por unidade federativa. O repositório documenta a origem dos dados, os filtros e as limitações da análise.
 
-### [Avengers — Interface Interativa](https://github.com/EmanoelBusson/project-avgdoomsday)
-Interface em HTML, CSS e JavaScript com busca e filtros de personagens, renderização dinâmica, menu móvel e modais de vídeo.
+## 🛠️ Competências
 
-### [RestauranteFaculdade](https://github.com/EmanoelBusson/RestauranteFaculdade)
-Site de restaurante com navegação por seções, menu móvel e animações, desenvolvido com HTML, CSS, JavaScript e jQuery.
+- **Análise de dados:** Python, pandas, organização de bases, gráficos e exploração de indicadores.
+- **Visualização:** Plotly e Streamlit; conhecimentos de Power BI.
+- **Consultas e produtividade:** conhecimentos de SQL e Excel.
+- **Tecnologia:** Git, GitHub, JavaScript e fundamentos de desenvolvimento web.
 
-### [ToDoListSpring](https://github.com/EmanoelBusson/ToDoListSpring)
-API de gerenciamento de tarefas em Java 21 e Spring Boot, com cadastro de usuários, autenticação Basic, hash de senhas com BCrypt e persistência com Spring Data JPA e H2.
+> Este perfil apresenta projetos e conhecimentos técnicos; não substitui comprovação de experiência profissional.
 
-### [Dashboard COVID-19](https://github.com/EmanoelBusson/analise-dados-covid19)
-Dashboard em Python com Streamlit, pandas e Plotly para visualizar indicadores por estado e acompanhar séries temporais.
+## 💻 Outros projetos de programação
+
+- [Sistema de Restaurantes em Python](https://github.com/EmanoelBusson/SistemaDeRestaurantePython) — programação orientada a objetos e cálculo de médias de avaliações.
+- [RestauranteFaculdade](https://github.com/EmanoelBusson/RestauranteFaculdade) — projeto acadêmico de desenvolvimento de site para restaurante.
+- [Avengers — Interface Interativa](https://github.com/EmanoelBusson/project-avgdoomsday) — interface com busca, filtros e interação em JavaScript.
 
 ## 🎓 Formação
 
-- **Bacharelado em Ciência da Computação** — Anhanguera
-- **MBA em Tecnologia para Negócios: AI, Data Science e Big Data** — PUCRS
+- **Bacharelado em Ciência da Computação** — Anhanguera.
+- **MBA em Tecnologia para Negócios: AI, Data Science e Big Data** — PUCRS.
 
-## 📬 Contato
+## 📫 Contato
 
 - [LinkedIn](https://www.linkedin.com/in/emanoel-busson-6196b1238/)
 - [E-mail](mailto:emanoelbusson17@gmail.com)
+
+📍 São Paulo, SP | Aberto a oportunidades de entrada na área de Dados.
